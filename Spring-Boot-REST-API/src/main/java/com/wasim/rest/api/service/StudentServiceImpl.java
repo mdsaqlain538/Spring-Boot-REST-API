@@ -27,7 +27,7 @@ public class StudentServiceImpl implements StudentService{
 
 	@Override
 	public Student updateStudent(long id, Student student) {
-		student.setId(id);
+		//student.setId(id);
 		return studentRepository.save(student);
 	}
 
